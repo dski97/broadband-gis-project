@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "nyc_boroughs",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "borough_name": "Manhattan", "borough_code": "MN", "area_sq_mi": 125.12665474051774 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -74.02, 40.7 ], [ -73.91, 40.7 ], [ -73.91, 40.88 ], [ -74.02, 40.88 ], [ -74.02, 40.7 ] ] ] } },
+{ "type": "Feature", "properties": { "borough_name": "Brooklyn", "borough_code": "BK", "area_sq_mi": 235.87142664725187 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -74.05, 40.57 ], [ -73.83, 40.57 ], [ -73.83, 40.74 ], [ -74.05, 40.74 ], [ -74.05, 40.57 ] ] ] } },
+{ "type": "Feature", "properties": { "borough_name": "Queens", "borough_code": "QN", "area_sq_mi": 426.43085631408036 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -73.96, 40.54 ], [ -73.7, 40.54 ], [ -73.7, 40.8 ], [ -73.96, 40.8 ], [ -73.96, 40.54 ] ] ] } },
+{ "type": "Feature", "properties": { "borough_name": "Bronx", "borough_code": "BX", "area_sq_mi": 139.79843928212645 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -73.93, 40.79 ], [ -73.76, 40.79 ], [ -73.76, 40.92 ], [ -73.93, 40.92 ], [ -73.93, 40.79 ] ] ] } },
+{ "type": "Feature", "properties": { "borough_name": "Staten Island", "borough_code": "SI", "area_sq_mi": 224.84696691816981 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -74.26, 40.48 ], [ -74.05, 40.48 ], [ -74.05, 40.65 ], [ -74.26, 40.65 ], [ -74.26, 40.48 ] ] ] } }
+]
+}

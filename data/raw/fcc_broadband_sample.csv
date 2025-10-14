@@ -1,0 +1,6 @@
+provider_name,technology_code,technology_name,max_download_mbps,max_upload_mbps,block_count_nyc
+Verizon Fios,50,Fiber,940,880,15234
+Spectrum,40,Cable,1000,35,23456
+Optimum,40,Cable,940,35,18765
+T-Mobile,71,5G,245,100,12000
+Starry,50,Fiber,200,200,5000
