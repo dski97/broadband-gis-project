@@ -1,0 +1,35 @@
+
+NYC BROADBAND MARKET EXPANSION ANALYSIS
+=======================================
+
+BOROUGH SUMMARY:
+ borough_name  block_groups  total_population  avg_median_income  total_households  broadband_adoption_pct
+       Queens          2734           3796111            90171.0           1518334                   80.41
+     Brooklyn          2448           3313958            94566.0           1381953                   80.33
+    Manhattan          1434           2082780           113114.0           1085197                   76.58
+        Bronx           940           1290693            60670.0            491189                   80.94
+Staten Island           290            458081           106325.0            168547                   82.43
+
+MARKET OPPORTUNITY BY BOROUGH:
+ borough_name  opportunity_areas  avg_opportunity_score  max_opportunity_score
+    Manhattan               1434                3346.57               39890.94
+Staten Island                290                2566.53               10634.60
+     Brooklyn               2443                2206.58               25589.73
+       Queens               2731                2106.98               39890.94
+        Bronx                939                1336.00               11772.86
+
+TOP 3 EXPANSION TARGETS:
+       geoid borough_name  median_income  opportunity_score
+360810019021       Queens         157877           39890.94
+360810019021    Manhattan         157877           39890.94
+360810001022       Queens         226714           30581.78
+
+STRATEGIC RECOMMENDATIONS:
+1. Manhattan: Highest opportunity scores - target affluent underserved areas
+2. Queens: Largest market - 2,731 expansion opportunities
+3. Brooklyn: Strong secondary market with 2,443 target areas
+
+NEXT STEPS:
+- Conduct site surveys of top 20 target areas
+- Assess infrastructure requirements and costs
+- Develop detailed ROI models for Phase 1
