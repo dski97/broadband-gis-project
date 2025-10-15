@@ -67,6 +67,15 @@ Pipfile.lock
 # VS Code
 .vscode/
 
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+config.ini
+secrets.json
+*_api_key.txt
+credentials.json
+
 # Data, logs, outputs
 *.log
 *.csv
